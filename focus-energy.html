@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Energy | FocusPact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="bg-layer" class="bg-forest"></div>
+    <div class="noise-overlay"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">FocusPact<span class="dot">.</span></div>
+        <div class="nav-links">
+            <a href="index.html">Library Hall</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="focus-energy.html" class="active">Focus Energy</a>
+            <a href="study-buddy.html">Study Buddy</a>
+            <a href="rules.html">The Code</a>
+        </div>
+        <a href="session.html" class="cta-btn">Join Energy</a>
+    </nav>
+
+    <div class="container section-padding fade-in-up">
+        <h1 class="section-title">Global Focus Energy Network</h1>
+        <p class="energy-intro">Experience the collective focus power of scholars worldwide. Every focused mind contributes to our shared energy field.</p>
+
+        <!-- Energy Visualization -->
+        <div class="energy-visualization">
+            <div class="energy-core">
+                <div class="energy-pulse" id="energy-pulse"></div>
+                <div class="energy-level" id="energy-level">87%</div>
+                <div class="energy-label">Global Focus Intensity</div>
+            </div>
+
+            <div class="energy-stats">
+                <div class="stat-item">
+                    <div class="stat-number" id="active-users">2,847</div>
+                    <div class="stat-label">Active Scholars</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="total-hours">127,492</div>
+                    <div class="stat-label">Focus Hours Today</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="energy-peak">94%</div>
+                    <div class="stat-label">Peak Energy</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Energy Map -->
+        <div class="energy-map-section">
+            <h2>Focus Energy Map</h2>
+            <div class="energy-map" id="energy-map">
+                <!-- Interactive world map with focus energy hotspots -->
+                <div class="map-placeholder">
+                    <div class="energy-nodes">
+                        <div class="node active" style="left: 25%; top: 30%;" data-region="North America" data-energy="92%"></div>
+                        <div class="node active" style="left: 45%; top: 35%;" data-region="Europe" data-energy="88%"></div>
+                        <div class="node active" style="left: 65%; top: 40%;" data-region="Asia" data-energy="95%"></div>
+                        <div class="node active" style="left: 15%; top: 60%;" data-region="South America" data-energy="76%"></div>
+                        <div class="node active" style="left: 55%; top: 65%;" data-region="Australia" data-energy="81%"></div>
+                    </div>
+                    <div class="map-overlay"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Energy Insights -->
+        <div class="energy-insights">
+            <h2>Energy Insights</h2>
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <h4>🌅 Morning Surge</h4>
+                    <p>Global focus peaks at 9:00 AM UTC with 94% intensity</p>
+                    <div class="insight-trend positive">+12% vs yesterday</div>
+                </div>
+                <div class="insight-card">
+                    <h4>🌙 Late Night Focus</h4>
+                    <p>Asia leads with 95% energy during midnight hours</p>
+                    <div class="insight-trend positive">+8% this week</div>
+                </div>
+                <div class="insight-card">
+                    <h4>📚 Study Waves</h4>
+                    <p>Energy surges during exam seasons worldwide</p>
+                    <div class="insight-trend neutral">Stable trend</div>
+                </div>
+                <div class="insight-card">
+                    <h4>🤝 Group Effect</h4>
+                    <p>Collective sessions boost energy by 23%</p>
+                    <div class="insight-trend positive">+15% this month</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Personal Energy Contribution -->
+        <div class="personal-energy">
+            <h2>Your Energy Contribution</h2>
+            <div class="contribution-stats">
+                <div class="contribution-item">
+                    <div class="contribution-value" id="personal-contribution">0.02%</div>
+                    <div class="contribution-label">Of Global Energy</div>
+                </div>
+                <div class="contribution-item">
+                    <div class="contribution-value" id="personal-rank">#1,247</div>
+                    <div class="contribution-label">Global Rank</div>
+                </div>
+                <div class="contribution-item">
+                    <div class="contribution-value" id="personal-streak">7 days</div>
+                    <div class="contribution-label">Current Streak</div>
+                </div>
+            </div>
+            <div class="energy-message">
+                <p>Your focused sessions contribute to the global energy field. Every minute of concentration ripples outward, inspiring others to join the collective focus.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="focus-energy.js"></script>
+</body>
+</html>
